@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #faf9f7;
+  --color-surface-dim: #dadad8;
+  --color-surface-bright: #faf9f7;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container: #efeeec;
+  --color-surface-container-high: #e9e8e6;
+  --color-surface-container-highest: #e3e2e0;
+  --color-on-surface: #1a1c1b;
+  --color-on-surface-variant: #41484b;
+  --color-inverse-surface: #2f3130;
+  --color-inverse-on-surface: #f1f1ef;
+  --color-outline: #72787b;
+  --color-outline-variant: #c1c7cb;
+  --color-surface-tint: #416371;
+  --color-primary: #416371;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #7699a8;
+  --color-on-primary-container: #08313d;
+  --color-inverse-primary: #a8ccdc;
+  --color-secondary: #4f6448;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #d2eac6;
+  --color-on-secondary-container: #556a4e;
+  --color-tertiary: #725a41;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #ac8f73;
+  --color-on-tertiary-container: #3c2914;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #c4e8f9;
+  --color-primary-fixed-dim: #a8ccdc;
+  --color-on-primary-fixed: #001f29;
+  --color-on-primary-fixed-variant: #284b59;
+  --color-secondary-fixed: #d2eac6;
+  --color-secondary-fixed-dim: #b6cdab;
+  --color-on-secondary-fixed: #0d200a;
+  --color-on-secondary-fixed-variant: #384c32;
+  --color-tertiary-fixed: #ffdcbd;
+  --color-tertiary-fixed-dim: #e1c1a2;
+  --color-on-tertiary-fixed: #291805;
+  --color-on-tertiary-fixed-variant: #59422b;
+  --color-background: #faf9f7;
+  --color-on-background: #1a1c1b;
+
+  --spacing-base: 8px;
+  --spacing-xs: 4px;
+  --spacing-sm: 12px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 64px;
+  --spacing-margin-mobile: 20px;
+  --spacing-margin-desktop: 120px;
+  --spacing-gutter: 16px;
+
+  --font-body-lg: "Manrope", sans-serif;
+  --font-body-md: "Manrope", sans-serif;
+  --font-body-sm: "Manrope", sans-serif;
+  --font-label-lg: "Manrope", sans-serif;
+  --font-label-sm: "Manrope", sans-serif;
+  --font-display-lg: "Plus Jakarta Sans", sans-serif;
+  --font-headline-lg: "Plus Jakarta Sans", sans-serif;
+  --font-headline-md: "Plus Jakarta Sans", sans-serif;
+  --font-headline-sm: "Plus Jakarta Sans", sans-serif;
+}
+
+@utility text-body-lg { font-size: 18px; line-height: 28px; font-weight: 400; }
+@utility text-body-md { font-size: 16px; line-height: 24px; font-weight: 400; }
+@utility text-body-sm { font-size: 14px; line-height: 20px; font-weight: 400; }
+@utility text-headline-md { font-size: 24px; line-height: 32px; font-weight: 600; }
+@utility text-headline-sm { font-size: 20px; line-height: 28px; font-weight: 500; }
+@utility text-display-lg { font-size: 40px; line-height: 48px; letter-spacing: -0.02em; font-weight: 700; }
+@utility text-headline-lg { font-size: 32px; line-height: 40px; letter-spacing: -0.01em; font-weight: 600; }
+@utility text-label-lg { font-size: 14px; line-height: 20px; letter-spacing: 0.05em; font-weight: 600; }
+@utility text-label-sm { font-size: 12px; line-height: 16px; letter-spacing: 0.08em; font-weight: 600; }
+
+@utility restful-shadow { box-shadow: 0 4px 20px rgba(118, 153, 168, 0.08); }
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+  }
+}
